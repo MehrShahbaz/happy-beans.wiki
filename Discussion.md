@@ -1,4 +1,4 @@
-> Create a new page with a title like:
+> Create a new page with a title starting with '_' like:
 > ```
 > _Discussion #2 About evening meeting
 > ```
