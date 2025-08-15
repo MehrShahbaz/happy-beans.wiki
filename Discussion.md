@@ -1,1 +1,1 @@
-home
+[#1](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%231-Blueprint:-features)
