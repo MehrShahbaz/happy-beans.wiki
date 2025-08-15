@@ -38,7 +38,7 @@
 
    * Add an emoji and a comment with estimated review time.
 
-     * ✅ *(1st check)* — “I’ll work on this review.”
+     * :eyes: *(1st check)* — “I’ll work on this review.”
      * ✅ *(2nd check)* — “Review completed.”
      * Example comment: *“Will do it by 18:00.”*
 
