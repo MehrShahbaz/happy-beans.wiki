@@ -13,3 +13,4 @@ Discussion Log
 * [#1 plan: features](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%231-Blueprint:-features)
 * [#2 rule: evening-meeting](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%232-About-evening-meeting)
 * [#3 plan: what happens when payment is successful?](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion-%233-what-happens:-payment-successful)
+* [#4 plan: topics] (https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion-%234-what-happens:-payment-successful)
