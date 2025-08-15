@@ -14,3 +14,4 @@ Discussion Log
 * [#2 rule: evening-meeting](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%232-About-evening-meeting)
 * [#3 plan: what happens when payment is successful?](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion-%233-what-happens:-payment-successful)
 * [#4 docs: Our expectation](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion-%234-Our-Expectation)
+* [#5 plan: dockerize on weekends](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion-%235-plan:-dockerize)
