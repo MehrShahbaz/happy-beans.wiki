@@ -50,3 +50,6 @@
 
    * Monday–Friday, **10:00–18:00**
 
+
+5.**Decision sharing**
+* All decisions affecting the structure and flow of the project will be explained and discussed with all the members 
