@@ -1,8 +1,5 @@
 🫘🫛🥔🌱 Hi, Welcome to the happy-beans wiki! 🫘🫛🥔🌱
 
-Wiki Home
-[home](https://github.com/MehrShahbaz/happy-beans/wiki)
-
 Team Members
 * [Mariia](https://github.com/mariyakulikova)
 * [Apoorva](https://github.com/Apoorva-S-Natesh)
