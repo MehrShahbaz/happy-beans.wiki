@@ -2,7 +2,10 @@
 > ```
 > _Discussion #2 About evening meeting
 > ```
-> Next, indicate the **type** of and add a simple **name** below it.
+> Next, indicate the **type** of and add a simple **name** below it with its **link**.
+> ```
+> [#1 plan: features](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%231-Blueprint:-features)
+> ```
 > Possible types include:
 > - plan
 > - rule
