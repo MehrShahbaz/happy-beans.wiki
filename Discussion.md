@@ -6,10 +6,7 @@
 > ```
 > [#1 plan: features](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%231-Blueprint:-features)
 > ```
-> Possible types include:
-> - plan
-> - rule
-> - etc
+> Possible types include: plan, rule, or etc
 
 
 Discussion Log
