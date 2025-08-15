@@ -1,15 +1,15 @@
-Create a new page with a title like:
-```
-_Discussion #2 About evening meeting
-```
+> Create a new page with a title like:
+> ```
+> _Discussion #2 About evening meeting
+> ```
+> Next, indicate the **type** of and add a simple **name** below it.
+> Possible types include:
+> - plan
+> - rule
+> - etc
 
-Next, indicate the type of discussion and add a brief description below it.
 
-Possible types include:
-- plan
-- rule
-- etc
-
+Discussion Log
 * [#1 plan: features](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%231-Blueprint:-features)
 * [#2 rule: Evening-meeting](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%232-About-evening-meeting)
 * [#3 plan: what happens when payment is successful?](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion-%233-what-happens:-payment-successful)
