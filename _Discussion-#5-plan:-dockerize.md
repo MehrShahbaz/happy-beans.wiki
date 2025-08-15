@@ -1,0 +1,1 @@
+We should try to dockerize our step2 on weekends
