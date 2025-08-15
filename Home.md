@@ -9,16 +9,44 @@
 ## Tasks/Tickets
 [Tasks Tracker](https://www.notion.so/24dded47dc2d80ce904ac2ef3e245653?v=24dded47dc2d802289ea000c061b1700&source=copy_link)
 
-## Rule
-- **Morning Meeting**  
-  - Start with specific topics carried over from the last evening meeting.
+## Rules & Workflow
 
-- **Evening Meeting**
-  - Have a short conversation on next topics before going home.
-  - Define 3-4 topics for the next day
-  - Assign each topic to one person, and that person researches before the next morning meeting.
+### **Morning Meeting**
 
-- Examples:
-  - Daily meeting (20/08/25) 10:00 — discuss about `mapping` (Jin)
-  - Daily meeting (20/08/25) 11:30 — discuss about `payment` (Mariia)
-  - ...
+* Begin with **specific topics** carried over from the previous **evening meeting**.
+
+### **Evening Meeting**
+
+* End the day with a **short discussion** to decide the **next day’s topics**.
+* Select **3–4 topics** for the next day.
+* Assign **each topic** to one person, who will research it before the **morning meeting**.
+
+**Example Schedule:**
+
+* **Daily Meeting** (20/08/25) 10:00 — *Mapping* *(Jin)*
+* **Daily Meeting** (20/08/25) 11:30 — *Payment* *(Mariia)*
+
+---
+
+### **General Rules**
+
+1. **Set a brainstorming time limit** before discussions.
+
+   * Example: *“Let’s talk about payment planning for 30 min.”*
+
+2. **PR Review Tracking in “happy-beans”**
+
+   * Add an emoji and a comment with estimated review time.
+
+     * ✅ *(1st check)* — “I’ll work on this review.”
+     * ✅ *(2nd check)* — “Review completed.”
+     * Example comment: *“Will do it by 18:00.”*
+
+3. **Facilitation Trial**
+
+   * Starting **next Monday**, one person will facilitate the meeting.
+
+4. **Working Hours**
+
+   * Monday–Friday, **10:00–18:00**
+
