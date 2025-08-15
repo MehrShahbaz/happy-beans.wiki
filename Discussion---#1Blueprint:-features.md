@@ -1,4 +1,4 @@
-# Entities-related features
+# Blueprint: features
 
 - Role: Member
     - register
