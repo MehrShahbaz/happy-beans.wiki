@@ -1,1 +1,2 @@
-[#1](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%231-Blueprint:-features)
+[#1 plan:features](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%231-Blueprint:-features)
+[#2 rule:Evening-meeting](https://github.com/MehrShahbaz/happy-beans/wiki/_Discussion--%232-About-evening-meeting)
