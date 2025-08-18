@@ -7,7 +7,7 @@
 * Recommendation system
 
 ### 2. Additional features
-* Cou pon
+* Coupon
    * 	e.g. if a user order more than 10 amount, coupon is given
 * Refund
 * First-Come-First-Served
