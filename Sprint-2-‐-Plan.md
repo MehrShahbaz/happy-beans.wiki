@@ -4,12 +4,13 @@
 ### 1. Implement core 2-3 features
 * (Custom Feature) Meal-Scheduling
 * Ranking
-* Recommendation system
 
 ### 2. Additional features
-* Coupon
-   * 	e.g. if a user order more than 10 amount, coupon is given
-* Refund
-* First-Come-First-Served
+* We'll do it, when we have time
+   * Recommendation system
+   * Coupon
+      * 	e.g. if a user order more than 10 amount, coupon is given
+   * Refund
+   * First-Come-First-Served
 
 
