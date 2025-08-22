@@ -19,4 +19,5 @@
    * Refund
    * First-Come-First-Served
 
-
+- [HTTPs](https://www.happy-beans.shop/api/health)
+- [Live API docs](https://www.happy-beans.shop/docs/index.html)
