@@ -87,6 +87,12 @@ catch (ex: Exception) {
 
 - Using `logger.error(ex) { ... }` ensures the **full stack trace** is captured.
 - The lambda `{ ... }` runs only if the level is enabled → **no wasted string building**.
+What It Means
+Normally, when you write a log statement like logger.error("Something happened: " + variable), the string concatenation ("Something happened: " + variable) is performed first, regardless of whether the log level is enabled. If the log level is set to INFO (the default for production), the resulting string is just discarded. This wastes CPU cycles and memory.
+
+With a lazy message, you pass a lambda function to the logger, which is a block of code to be executed later. The logger checks its current level first. Since you're using logger.error { ... }, it only executes the code inside the {} block if the ERROR level is enabled. If the level is, for example, INFO, the logger simply skips over the entire block without evaluating the string.
+
+
 
 ---
 
