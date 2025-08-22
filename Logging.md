@@ -43,7 +43,7 @@ logging.level.happybeans=TRACE
 logging.pattern.console=%d{yyyy-MM-dd'T'HH:mm:ss.SSSXXX} %-5level [%thread] %X{correlationId:-no-corr} %logger{36} - %msg%n%ex
 ```
 
-- `logging.level.root=INFO` keeps third‑party libraries from spamming `DEBUG` but still shows their `INFO` and above.
+- `logging.level.root=INFO` keeps third‑party libraries from cluttering `DEBUG` but still shows their `INFO` and above.
 - `logging.level.happybeans=TRACE` lets **our code** use very verbose logs locally without framework noise.
 - `logging.pattern.console` defines the console output, including `%X{correlationId}`.
 
