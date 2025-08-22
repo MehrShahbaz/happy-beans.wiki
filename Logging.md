@@ -91,7 +91,7 @@ catch (ex: Exception) {
 ---
 
 ## 5) Add a Correlation ID Filter (MDC)
-This filter ensures every log line in a request carries the same **Correlation ID**, either provided by the client (`X-Correlation-Id`) or generated server-side. It also **echoes** that header back to the client.
+A correlation ID is a unique identifier assigned to a single request at the very beginning of its lifecycle. This ID is then included in every log entry generated as that request is processed by your application. This makes it easy to filter logs and see all the actions, from an INFO log showing an order being placed to an ERROR log from a database failure, that are related to a specific transaction.
 
 ```kotlin
 import org.slf4j.MDC
