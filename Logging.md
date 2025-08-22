@@ -3,7 +3,7 @@
 ## 0) Prerequisites (one-time)
 - Spring Boot (Kotlin)
 - Logback is the default logging backend for Spring Boot.
-- We’ll use [KotlinLogging](https://github.com/MicroUtils/kotlin-logging) for idiomatic Kotlin loggers.
+- We’ll use KotlinLogging
 
 <details>
 <summary>Optional: Gradle dependencies (usually present by default)</summary>
