@@ -1,4 +1,19 @@
 # AWS Monitoring, Logging & Alerting Setup Guide
+# 🚦 Why Monitoring & Logging is Needed
+
+Our app is running on an **EC2 instance (a virtual server in AWS)**.
+
+- **Without monitoring:**
+    - You won’t know if the server is **slow, running out of memory, or crashing** until users complain.
+    - If something breaks, you’re stuck guessing.
+- **With monitoring & logging:**
+    - You **see problems early** (like high CPU, low disk space).
+    - You **get notified (email/SMS)** before users complain.
+    - You have **logs (history of events)** so you can **debug WHY** something broke.
+
+👉 Monitoring = **health of the system**.
+👉 Logging = **history/details of what happened**.
+👉 Alerts = **early warning system**.
 
 ## 1. Overview
 
